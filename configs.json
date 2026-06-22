@@ -1,0 +1,14 @@
+{
+  "configs": [
+    {
+      "id": "N7C6",
+      "name": "twaroga",
+      "file": "configs/twaroga.phantom",
+      "author": "phantom",
+      "version": "1.0",
+      "description": "Twaroga config for Phantom Client",
+      "modules_count": 120,
+      "date": "2025-01-15"
+    }
+  ]
+}
